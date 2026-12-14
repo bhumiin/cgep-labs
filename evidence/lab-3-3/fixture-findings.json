@@ -1,0 +1,775 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "ac3": {
+              "bucket_resource": [
+                {
+                  "address": "google_storage_bucket.bad_no_cmek",
+                  "mode": "managed",
+                  "name": "bad_no_cmek",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-no-cmek",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.bad_no_labels",
+                  "mode": "managed",
+                  "name": "bad_no_labels",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": null,
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-no-labels",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.bad_public",
+                  "mode": "managed",
+                  "name": "bad_public",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-public",
+                    "public_access_prevention": "inherited",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": false
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.good",
+                  "mode": "managed",
+                  "name": "good",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-good",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                }
+              ],
+              "deny": [
+                "[AC-3] google_compute_firewall.open_ssh: management port 22 open to 0.0.0.0/0. Remediation: narrow source_ranges or remove the rule.",
+                "[AC-3] google_storage_bucket.bad_public: bucket allows public access. Remediation: set uniform_bucket_level_access=true and public_access_prevention=\"enforced\"."
+              ]
+            },
+            "ac3_test": {
+              "compliant_bucket": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.good",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "public_access_prevention": "enforced",
+                          "uniform_bucket_level_access": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "open_firewall": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_compute_firewall.open_ssh",
+                        "type": "google_compute_firewall",
+                        "values": {
+                          "allow": [
+                            {
+                              "ports": [
+                                "22"
+                              ],
+                              "protocol": "tcp"
+                            }
+                          ],
+                          "direction": "INGRESS",
+                          "source_ranges": [
+                            "0.0.0.0/0"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "public_bucket": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.bad",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "public_access_prevention": "inherited",
+                          "uniform_bucket_level_access": false
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "test_compliant_bucket_passes": true,
+              "test_open_management_port_fails": true,
+              "test_public_bucket_fails": true
+            },
+            "cm6": {
+              "all_resources": [
+                {
+                  "address": "google_compute_firewall.open_ssh",
+                  "mode": "managed",
+                  "name": "open_ssh",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 1,
+                  "sensitive_values": {
+                    "allow": [
+                      {
+                        "ports": [
+                          false
+                        ]
+                      }
+                    ],
+                    "deny": [],
+                    "destination_ranges": [],
+                    "log_config": [],
+                    "source_ranges": [
+                      false
+                    ]
+                  },
+                  "type": "google_compute_firewall",
+                  "values": {
+                    "allow": [
+                      {
+                        "ports": [
+                          "22"
+                        ],
+                        "protocol": "tcp"
+                      }
+                    ],
+                    "deny": [],
+                    "description": null,
+                    "direction": "INGRESS",
+                    "disabled": null,
+                    "log_config": [],
+                    "name": "lab33-open-ssh",
+                    "network": "lab33-demo",
+                    "priority": 1000,
+                    "project": "cge-p-lab-517415",
+                    "source_ranges": [
+                      "0.0.0.0/0"
+                    ],
+                    "source_service_accounts": null,
+                    "source_tags": null,
+                    "target_service_accounts": null,
+                    "target_tags": null,
+                    "timeouts": null
+                  }
+                },
+                {
+                  "address": "google_compute_network.demo",
+                  "mode": "managed",
+                  "name": "demo",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 0,
+                  "sensitive_values": {},
+                  "type": "google_compute_network",
+                  "values": {
+                    "auto_create_subnetworks": false,
+                    "delete_default_routes_on_create": false,
+                    "description": null,
+                    "enable_ula_internal_ipv6": null,
+                    "name": "lab33-demo",
+                    "network_firewall_policy_enforcement_order": "AFTER_CLASSIC_FIREWALL",
+                    "project": "cge-p-lab-517415",
+                    "timeouts": null
+                  }
+                },
+                {
+                  "address": "google_kms_crypto_key.key",
+                  "mode": "managed",
+                  "name": "key",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 1,
+                  "sensitive_values": {
+                    "effective_labels": {},
+                    "primary": [],
+                    "terraform_labels": {},
+                    "version_template": []
+                  },
+                  "type": "google_kms_crypto_key",
+                  "values": {
+                    "labels": null,
+                    "name": "lab33-key",
+                    "purpose": "ENCRYPT_DECRYPT",
+                    "rotation_period": null,
+                    "skip_initial_version_creation": null,
+                    "timeouts": null
+                  }
+                },
+                {
+                  "address": "google_kms_key_ring.ring",
+                  "mode": "managed",
+                  "name": "ring",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 0,
+                  "sensitive_values": {},
+                  "type": "google_kms_key_ring",
+                  "values": {
+                    "location": "us-central1",
+                    "name": "lab33-ring",
+                    "project": "cge-p-lab-517415",
+                    "timeouts": null
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.bad_no_cmek",
+                  "mode": "managed",
+                  "name": "bad_no_cmek",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-no-cmek",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.bad_no_labels",
+                  "mode": "managed",
+                  "name": "bad_no_labels",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": null,
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-no-labels",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.bad_public",
+                  "mode": "managed",
+                  "name": "bad_public",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-bad-public",
+                    "public_access_prevention": "inherited",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": false
+                  }
+                },
+                {
+                  "address": "google_storage_bucket.good",
+                  "mode": "managed",
+                  "name": "good",
+                  "provider_name": "registry.terraform.io/hashicorp/google",
+                  "schema_version": 2,
+                  "sensitive_values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "effective_labels": {},
+                    "encryption": [
+                      {}
+                    ],
+                    "labels": {},
+                    "lifecycle_rule": [],
+                    "logging": [],
+                    "retention_policy": [],
+                    "soft_delete_policy": [],
+                    "terraform_labels": {},
+                    "versioning": [],
+                    "website": []
+                  },
+                  "type": "google_storage_bucket",
+                  "values": {
+                    "autoclass": [],
+                    "cors": [],
+                    "custom_placement_config": [],
+                    "default_event_based_hold": null,
+                    "effective_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "enable_object_retention": null,
+                    "encryption": [
+                      {}
+                    ],
+                    "force_destroy": false,
+                    "labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "lifecycle_rule": [],
+                    "location": "US-CENTRAL1",
+                    "logging": [],
+                    "name": "cge-p-lab-517415-lab33-good",
+                    "public_access_prevention": "enforced",
+                    "requester_pays": null,
+                    "retention_policy": [],
+                    "storage_class": "STANDARD",
+                    "terraform_labels": {
+                      "compliance_scope": "cge-p-lab",
+                      "environment": "dev",
+                      "managed_by": "terraform",
+                      "project": "lab33"
+                    },
+                    "timeouts": null,
+                    "uniform_bucket_level_access": true
+                  }
+                }
+              ],
+              "deny": [
+                "[CM-6] google_storage_bucket.bad_no_labels: missing required labels [\"compliance_scope\", \"environment\", \"managed_by\", \"project\"]. Remediation: add the missing labels to the resource."
+              ],
+              "required": [
+                "compliance_scope",
+                "environment",
+                "managed_by",
+                "project"
+              ]
+            },
+            "cm6_test": {
+              "complete": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.good",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "labels": {
+                            "compliance_scope": "cge-p-lab",
+                            "environment": "dev",
+                            "managed_by": "terraform",
+                            "project": "x"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "missing": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.bad",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "labels": {
+                            "project": "x"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "no_labels": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.naked",
+                        "type": "google_storage_bucket",
+                        "values": {}
+                      }
+                    ]
+                  }
+                }
+              },
+              "test_complete_passes": true,
+              "test_no_labels_fail": true,
+              "test_partial_fails": true
+            },
+            "sc28": {
+              "deny": [
+                "[SC-28] google_storage_bucket.bad_no_cmek: missing customer-managed encryption key. Remediation: add encryption { default_kms_key_name = ... }."
+              ]
+            },
+            "sc28_test": {
+              "compliant_input": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.good",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "encryption": [
+                            {
+                              "default_kms_key_name": "projects/x/locations/us/keyRings/r/cryptoKeys/k"
+                            }
+                          ],
+                          "name": "good"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "noncompliant_input": {
+                "planned_values": {
+                  "root_module": {
+                    "resources": [
+                      {
+                        "address": "google_storage_bucket.bad",
+                        "type": "google_storage_bucket",
+                        "values": {
+                          "encryption": [],
+                          "name": "bad"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "test_compliant_passes": true,
+              "test_noncompliant_fails": true
+            }
+          },
+          "text": "data.compliance",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}
