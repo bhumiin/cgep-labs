@@ -6,3 +6,4 @@ tfplan
 *.tfplan
 .DS_Store
 .trestle-work/
+plan.json
